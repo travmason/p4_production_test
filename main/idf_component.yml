@@ -1,8 +1,9 @@
 ## IDF Component Manager Manifest File
 dependencies:
   ## Required IDF version
+  # v5.5.0-v5.5.2 lack ESP32-P4 clock/frequency fixes (per Olimex); tested on v5.5.5.
   idf:
-    version: '>=4.1.0'
+    version: '>=5.5.3,<5.6.0'
   # # Put list of dependencies here
   # # For components maintained by Espressif:
   # component: "~1.0.0"

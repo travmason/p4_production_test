@@ -28,7 +28,9 @@ history.
 
 ## Build and flash
 
-Tested with ESP-IDF v5.5.2.
+Tested with ESP-IDF v5.5.5. Olimex warns that v5.5.0 to v5.5.2 lack ESP32-P4
+clock/frequency fixes this board needs, so `main/idf_component.yml` requires
+v5.5.3 or later (and stays below v5.6).
 
     . $IDF_PATH/export.sh
     idf.py build

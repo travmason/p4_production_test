@@ -38,6 +38,12 @@ Tested with ESP-IDF v5.5.2.
 target (`esp32p4`), display mode, PSRAM, cache and partition settings are all
 pinned there, with the reason for each.
 
+`dependencies.lock` is not tracked either: ESP-IDF v5.5's component manager
+writes absolute paths into it for the vendored `esp-bsp` components, so a
+committed copy only builds on the machine that wrote it. Every registry
+component is pinned to an exact version in `main/idf_component.yml` instead.
+If you have an old `dependencies.lock` from before this change, delete it.
+
 ## Running it on the Mac
 
 `sim/` builds the same UI sources into a desktop window, so the graphics can be

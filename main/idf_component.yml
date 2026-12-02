@@ -14,7 +14,20 @@ dependencies:
   #   # `public` flag doesn't have an effect dependencies of the `main` component.
   #   # All dependencies of `main` are public by default.
   #   public: true
-  espressif/usb: ^1.1.0
-  # Pinned to the release the dashboard was validated on. Without this the
-  # component manager moves to the newest 9.x whenever any manifest changes.
+  # Every registry component is pinned to the release the dashboard was
+  # validated on, transitive ones included. dependencies.lock is not tracked:
+  # ESP-IDF v5.5's component manager writes absolute paths into it for the
+  # vendored esp-bsp components, so a committed lock only works on the machine
+  # that wrote it. These pins keep builds on every machine to the same versions.
   lvgl/lvgl: "9.5.0"
+  espressif/usb: "1.4.1"
+  espressif/usb_host_hid: "1.2.0"
+  espressif/usb_host_uvc: "2.4.2"
+  espressif/esp_codec_dev: "1.5.11"
+  espressif/esp_lcd_ek79007: "2.0.2~1"
+  espressif/esp_video: "1.4.1"
+  espressif/esp_cam_sensor: "1.7.0"
+  espressif/esp_sccb_intf: "0.0.8"
+  espressif/esp_h264: "1.0.4"
+  espressif/esp_ipa: "1.3.1"
+  espressif/cmake_utilities: "0.5.3"
